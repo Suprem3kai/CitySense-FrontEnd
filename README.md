@@ -1,2 +1,2 @@
-# CitySense-FrontEnd
-CitySense frontend ui
+# CitySense
+CitySense git repo
